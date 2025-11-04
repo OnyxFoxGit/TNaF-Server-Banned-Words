@@ -2,11 +2,9 @@
 
 anal
 
-analsex
-
 anus
 
-assfuck
+beaner
 
 blowjob
 
@@ -20,8 +18,6 @@ cock
 
 cum
 
-cumshot
-
 faggot
 
 fellate
@@ -32,6 +28,8 @@ felching
 
 gook
 
+greaser
+
 jizz
 
 kike
@@ -40,25 +38,13 @@ labia
 
 masturbate
 
-jiggaboo
-
-jigaboo
-
-nazi
-
-n1gga
-
-n1gger
-
 nigger
 
 nigga
 
 niglet
 
-porn
-
-porno
+panchito
 
 penis
 
@@ -68,11 +54,11 @@ scrotum
 
 smegma
 
+spic
+
 spunk
 
 tranny
-
-trannie
 
 troon
 
@@ -80,7 +66,11 @@ trannies
 
 vagina
 
+veneco
+
 wank
+
+wetback
 
 
 This list is subject to change. If you're unsure, check back here again
